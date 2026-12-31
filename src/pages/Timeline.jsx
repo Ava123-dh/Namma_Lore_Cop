@@ -113,6 +113,17 @@ const Timeline = () => {
       details: 'At its peak, Vijayanagara was one of the largest and most prosperous cities in the world. The ruins at Hampi are now a UNESCO World Heritage Site.',
     },
     {
+      id: 'evt15',
+      year: '1399 CE',
+      era: 'medieval',
+      title: 'Wodeyars of Mysore',
+      route: '/timeline/wodeyar',
+      description: 'By their own tradition the Wodeyars began ruling Mysore in 1399. They took Srirangapatna in 1610, began the Mysore Dasara, and ruled until 1950.',
+      category: 'Politics',
+      image: `${baseUrl}images/wodeyar/wodeyar-9-palace.jpg`,
+      details: 'Beginning as chiefs under Vijayanagara, the Wodeyars lost real power to Hyder Ali and Tipu Sultan (1761–1799) and to British commissioners (1831–1881), returning to the throne each time. In 1947 Jayachamarajendra Wadiyar took Mysore into the Indian Union.',
+    },
+    {
       id: 'evt10',
       year: '1610 CE',
       era: 'modern',

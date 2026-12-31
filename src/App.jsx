@@ -12,6 +12,7 @@ import PampaTimeline from './pages/PampaTimeline'
 import HoysalaTimeline from './pages/HoysalaTimeline'
 import VijayanagaraTimeline from './pages/VijayanagaraTimeline'
 import TalikotaTimeline from './pages/TalikotaTimeline'
+import WodeyarTimeline from './pages/WodeyarTimeline'
 import KeladiTimeline from './pages/KeladiTimeline'
 import HyderAliTimeline from './pages/HyderAliTimeline'
 import TipuTimeline from './pages/TipuTimeline'
@@ -93,6 +94,7 @@ const CascadeShell = () => {
         <Route path="/timeline/hoysala" element={<HoysalaTimeline />} />
         <Route path="/timeline/vijayanagara" element={<VijayanagaraTimeline />} />
         <Route path="/timeline/talikota" element={<TalikotaTimeline />} />
+        <Route path="/timeline/wodeyar" element={<WodeyarTimeline />} />
         <Route path="/timeline/keladi" element={<KeladiTimeline />} />
         <Route path="/timeline/hyder-ali" element={<HyderAliTimeline />} />
         <Route path="/timeline/tipu" element={<TipuTimeline />} />

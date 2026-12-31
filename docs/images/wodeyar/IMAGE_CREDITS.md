@@ -1,0 +1,59 @@
+# wodeyar timeline — image credits
+
+Images from Wikimedia Commons, reused under their stated licenses, downloaded and served locally.
+
+- **wodeyar-1-chamundeshwari.jpg**
+  - Title: Chamundeshwari Temple Mysore
+  - Author: Rithwik
+  - License: Public domain
+  - Source: https://commons.wikimedia.org/wiki/File:Chamundeshwari_Temple_Mysore.jpg
+- **wodeyar-2-srirangapatna.jpg**
+  - Title: Gopura and prakara of Sri Ranganathaswamy temple on the island of Srirangapatna near Mysore in India
+  - Author: Adam Jones (Adam63)
+  - License: CC BY-SA 3.0
+  - Source: https://commons.wikimedia.org/wiki/File:Gopura_and_prakara_of_Sri_Ranganathaswamy_temple_on_the_island_of_Srirangapatna_near_Mysore_in_India.jpg
+- **wodeyar-3-kanthirava.jpg**
+  - Title: Kanthirava
+  - Author: Unknown artist; reproduced in C. Hayavadana Rao, History of Mysore (1943)
+  - License: Public domain
+  - Source: https://commons.wikimedia.org/wiki/File:Kanthirava.jpg
+- **wodeyar-4-chikka-devaraja.jpg**
+  - Title: Chikkadevaraja
+  - Author: Unknown artist; reproduced in C. Hayavadana Rao, History of Mysore (1943)
+  - License: Public domain
+  - Source: https://commons.wikimedia.org/wiki/File:Chikkadevaraja.jpg
+- **wodeyar-5-hyder-ali.jpg**
+  - Title: "Hyder Ali," a steel engraving from the 1790's (with modern hand coloring)
+  - Author: Unknown author
+  - License: Public domain
+  - Source: https://commons.wikimedia.org/wiki/File:%22Hyder_Ali,%22_a_steel_engraving_from_the_1790%27s_(with_modern_hand_coloring).jpg
+- **wodeyar-6-krishnaraja-iii-child.jpg**
+  - Title: Krishnaraja Wodeyar III as the child king
+  - Author: Unknown artist; reproduced in Constance E. Parsons, Mysore City (1930)
+  - License: Public domain
+  - Source: https://commons.wikimedia.org/wiki/File:Krishnaraja_Wodeyar_III_as_the_child_king.jpg
+- **wodeyar-7-krishnaraja-iii.jpg**
+  - Title: Krishnaraja Wadiyar III, Maharaja of Mysore
+  - Author: Unknown author (Rijksmuseum collection, c. 1866)
+  - License: CC0
+  - Source: https://commons.wikimedia.org/wiki/File:Krishnaraja_Wadiyar_III,_Maharaja_of_Mysore.jpg
+- **wodeyar-8-chamarajendra-x.jpg**
+  - Title: Chamarajednra Wadiyar X of Mysore1877
+  - Author: Samuel Bourne
+  - License: Public domain
+  - Source: https://commons.wikimedia.org/wiki/File:Chamarajednra_Wadiyar_X_of_Mysore1877.jpg
+- **wodeyar-9-palace.jpg**
+  - Title: Mysore palace June2025 02
+  - Author: Wanderlust Megha
+  - License: CC BY 4.0
+  - Source: https://commons.wikimedia.org/wiki/File:Mysore_palace_June2025_02.jpg
+- **wodeyar-10-krishnaraja-iv.jpg**
+  - Title: Maharaja Sir Sri Krishnaraja Wodiyar 1906 by 1906 K Keshavayya
+  - Author: K. Keshavayya
+  - License: Public domain
+  - Source: https://commons.wikimedia.org/wiki/File:Maharaja_Sir_Sri_Krishnaraja_Wodiyar_1906_by_1906_K_Keshavayya.jpg
+- **wodeyar-11-dasara.jpg**
+  - Title: Mysore Palace (8113480008)
+  - Author: Ashwin Kumar from Bangalore, India
+  - License: CC BY-SA 2.0
+  - Source: https://commons.wikimedia.org/wiki/File:Mysore_Palace_(8113480008).jpg

@@ -17,7 +17,9 @@ const cn = (...classes) => classes.filter(Boolean).join(' ')
  * rich content from the old accordion is preserved. When an event has no
  * image, a gradient date-card stands in — the date itself becomes the art.
  *
- * events: [{ id, year, title, subtitle?, category?, fullText?/description?, highlights?, image? }]
+ * events: [{ id, year, title, subtitle?, category?, fullText?/description?, highlights?, image?, imagePosition? }]
+ * imagePosition is a CSS object-position (e.g. 'center 25%') so a tall portrait
+ * keeps its face in view inside the wide card.
  * onOpen(id): fires when a card becomes active (used to feed the quiz nudge).
  */
 export default function HoverExpandTimeline({ events = [], onOpen }) {
@@ -105,6 +107,7 @@ export default function HoverExpandTimeline({ events = [], onOpen }) {
                   src={event.image}
                   alt={event.title}
                   draggable={false}
+                  style={event.imagePosition ? { objectPosition: event.imagePosition } : undefined}
                   className={cn(
                     'absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out',
                     isActive ? 'scale-100' : 'scale-110',
