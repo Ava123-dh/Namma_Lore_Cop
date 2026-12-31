@@ -11,13 +11,6 @@ const MysoreRenamedTimeline = () => {
   const navigate = useNavigate()
   const { isFavorite, toggleFavorite } = useFavorites()
   const [expandedEvent, setExpandedEvent] = useState(null)
-  const { showNudge, markSeen, hideNudge } = useQuizNudge(events.length)
-
-  const handleToggleEvent = (eventId) => {
-    const next = expandedEvent === eventId ? null : eventId
-    setExpandedEvent(next)
-    if (next === eventId) markSeen(eventId)
-  }
 
   const events = [
     {
@@ -38,6 +31,14 @@ const MysoreRenamedTimeline = () => {
       sources: [{ label: 'Wikipedia — Karnataka', url: 'https://en.wikipedia.org/wiki/Karnataka' }],
     },
   ]
+
+  const { showNudge, markSeen, hideNudge } = useQuizNudge(events.length)
+
+  const handleToggleEvent = (eventId) => {
+    const next = expandedEvent === eventId ? null : eventId
+    setExpandedEvent(next)
+    if (next === eventId) markSeen(eventId)
+  }
 
   const parentEvent = { id: 'evt15', title: 'Mysore renamed Karnataka', year: '1973 CE', category: 'Politics' }
 
